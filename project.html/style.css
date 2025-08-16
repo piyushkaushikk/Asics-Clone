@@ -1,0 +1,703 @@
+*{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    border: border-box;
+}
+.navbar{
+    height: 60px;
+    width: 1680px;
+    color: #000000;
+    font: 14px;
+    font-family: Helvetica;
+    display: flex;
+    align-items: center;
+    position:sticky;
+    display: inline-block;
+}
+.nav-logo{
+    height: 30px;
+    width: 90px;
+}
+.logo{
+    background-image: url("asics logo.png");
+    background-size: cover;
+    height: 90px;
+    width: 120px;
+    margin: 45px 0px 0px 68px;
+    display: inline-block;
+}
+.border{
+    border: 2px solid transparent;
+    color: #551a8b;
+}
+.border:hover{
+   text-decoration: underline;
+
+}
+
+.box1{
+    display: flex;
+    align-items:center;
+}
+.nav-men{
+    margin: 50px 0px 0px 220px;
+    color: #551a8b;
+    cursor: pointer;
+
+}
+.nav-women{
+    margin: 50px 0px 0px 23px;
+    color: #551a8b;
+    cursor: pointer;
+}
+.nav-kids{
+    margin: 50px 0px 0px 23px;
+    color: #551a8b;
+    cursor: pointer;
+}
+.nav-sports{
+    margin: 50px 0px 0px 23px;
+    color: #551a8b;
+    cursor: pointer;
+}
+.nav-collection{
+
+    margin: 50px 0px 0px 23px;
+    color: #551a8b;
+    cursor: pointer;
+   
+}
+.nav-offers{
+
+    margin: 50px 0px 0px 23px;
+    color: red;
+    cursor: pointer;
+}   
+.nav-running{
+
+    margin: 50px 0px 0px 23px;
+    color: #551a8b;
+    cursor: pointer;
+}
+.box2{
+   display: flex;
+   align-items: center;
+}
+.nav-search{
+    margin: 0px 0px 0px 1180px;
+    display: flex;
+}
+.search{
+    height: 25px;
+    width: 200px;
+    border: 2px solid #551a8b;
+    align-items:center;
+   cursor: text;
+}
+.search-icon{
+    margin: 5px;
+    cursor: pointer;
+}
+.nav-shop{
+
+   margin-left: 5px;
+   margin-top: 4px;
+   cursor: pointer;
+   
+}
+/**photo-section**/
+
+.photo-section{
+    background-image: url("asics.jpg");
+    background-size: cover;
+    height: 570px;
+    width: 1545px;
+    margin: 0px 10px 0px 0px;
+}
+.shop-section{
+    background-image: url("file.jpg");
+    background-size: cover;
+    height: 450px;
+    width: 1550px;
+    margin-top: 530px;
+}
+.centre-text{
+}
+.text{
+
+}
+h3{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.shoe-section{
+    height: 50px;
+}
+.image{
+    height: 80px;
+    display: inline;
+}
+h2{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    color: #551a8b;
+}
+.articles-section{
+    display: flex;
+    justify-content: space-evenly;
+    display: inline-block;
+    align-items: center;
+    margin-left: 20px;
+}
+.shoes1{
+    height: 220px;
+    width: 300px;
+    background-image: url("shoes1.webp");
+    background-size: cover;
+    display: inline-block;
+    margin-left: 30px;
+    cursor: pointer;
+
+}
+.shoes2{
+    height: 220px;
+    width: 300px;
+    background-image: url("shoes2.webp");
+    background-size: cover;
+    display: inline-block;
+    margin-left: 30px;
+    cursor: pointer;
+}
+.shoes3{
+    height: 220px;
+    width: 300px;
+    background-image: url("shoes3.webp");
+    background-size: cover;
+    display: inline-block;
+    margin-left: 30px;
+    cursor: pointer;
+
+}
+.shoes4{
+    height: 220px;
+    width: 300px;
+    background-image: url("shoes4.webp");
+    background-size: cover;
+    display: inline-block;
+    margin-left: 30px;
+    cursor: pointer;
+
+}
+.item-name{
+    display: inline-block;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.shoes1-name{
+    display: inline-block;
+    margin-right: 180px;
+    cursor: pointer;
+    background-color: pink;
+    border-radius: 8px;
+}
+.shoes2-name{
+    display: inline-block;
+    margin-right: 150px;
+    cursor: pointer;
+    background-color: pink;
+}
+.shoes3-name{
+    display: inline-block;
+    cursor: pointer;
+    background-color: pink;
+
+}
+.shoes4-name{
+    display: inline-block;
+    margin-left: 160px;
+    cursor: pointer;
+    background-color: pink;
+
+}
+.white-shoes{
+    height: 600px;
+    width: 1750px;
+    background-image: url("whiteshoes.jpg");
+    background-size: cover;
+
+}
+.grass-shoes{
+    height: 70px;
+    display: inline;
+}
+h3{
+    color: #551a8b;
+    margin-right: 100px;
+}
+.model-section{
+    justify-content: space-evenly;
+    display: flex;
+}
+.dress-name{
+    height: 80px;
+    justify-content: space-evenly;
+    display: flex;
+    
+}
+.men1{
+    height: 180px;
+    width: 180px;
+    background-image: url("men1.webp");
+    background-size: cover;
+    display: inline-block;
+}
+.men2{
+    height: 180px;
+    width: 180px;
+    background-image: url("men2.webp");
+    background-size: cover;
+    display: inline-block;
+}
+.men3{
+    height: 180px;
+    width: 180px;
+    background-image: url("men3.webp");
+    background-size: cover;
+    display: inline-block;
+}
+.women1{
+    height: 180px;
+    width: 180px;
+    background-image: url("women1.webp");
+    background-size: cover;
+    display: inline-block;
+}
+.men1-name{
+    display: inline-block;
+    margin-left: 50px;
+    margin-top: 10px;
+    cursor: pointer;
+    background-color: pink;
+    border-radius: 8px;
+
+}
+.men2-name{
+    display: inline-block;
+    margin-top: 10px;
+    cursor: pointer;
+    background-color: pink;
+    border-radius: 8px;
+
+
+}
+.men3-name{
+    display: inline-block;
+    margin-left: 20px;
+    margin-top: 10px;
+    cursor: pointer;
+    background-color: pink;
+    border-radius: 8px;
+}
+.women1-name{
+    display: inline-block;
+    margin-left: 40px;
+    margin-top: 10px;
+    cursor: pointer;
+    background-color: pink;
+    border-radius: 8px;
+}
+.types{
+    justify-content: space-evenly;
+    display: flex;
+}
+.type1{
+    height: 180px;
+    width: 220px;
+    background-image: url("type1.jpg");
+    background-size: cover;
+    display: inline-block;
+}
+.type2{
+    height: 180px;
+    width: 220px;
+    background-image: url("type2.jpg");
+    background-size: cover;
+    display: inline-block;
+}
+.type3{
+    height: 180px;
+    width: 220px;
+    background-image: url("type3.jpg");
+    background-size: cover;
+    display: inline-block;
+}
+.type4{
+    height: 180px;
+    width: 220px;
+    background-image: url("type4.jpg");
+    background-size: cover;
+    display: inline-block;
+}
+.types-name{
+    height: 50px;
+    justify-content: space-evenly;
+    display:flex ;
+}
+.type1-name{
+    display: inline-block;
+    margin-top: 10px;
+    margin-right: 120px;
+    margin-left: 20px;
+
+}
+.type2-name{
+    display: inline-block;
+    margin-top: 10px;
+    margin-right: 140px;
+
+}
+.type3-name{
+    display: inline-block;
+    margin-top: 10px;
+    margin-right: 120px;
+
+}
+.type4-name{
+    display: inline-block;
+    margin-top: 10px;
+
+}
+.buy-types{
+    display: flex;
+    justify-content: space-evenly;
+    color: white;
+   
+}
+.type1-name1{
+    border: 2px solid #551a8b;
+    border-radius: 10px;
+    background-color: #551a8b;
+    margin-right: 120px;
+    cursor: pointer;
+    background-color: pink;
+
+}
+.type2-name2{
+    border: 2px solid #551a8b;
+    border-radius: 10px;
+    background-color: #551a8b;
+    margin-right: 120px;
+    cursor: pointer;
+    background-color: pink;
+
+}
+.type3-name3{
+    border: 2px solid #551a8b;
+    border-radius: 10px;
+    background-color: #551a8b;
+    margin-right: 120px;
+    cursor: pointer;
+    background-color: pink;
+
+}
+.type4-name4{
+    border: 2px solid #551a8b;
+    border-radius: 10px;
+    background-color: #551a8b;
+    cursor: pointer;
+    background-color: pink;
+
+}
+.name-image{
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.name-image1{
+    height: 500px;
+    width: 550px;
+    background-image: url("name1.jpg");
+    background-size: cover;
+    display: inline-block;
+}
+.name-image2{
+    height: 500px;
+    width: 550px;
+    background-image: url("name2.jpg");
+    background-size: cover;
+    display: inline-block;
+
+}
+.name-image3{
+    height: 500px;
+    width: 550px;
+    background-image: url("name3.jpg");
+    background-size: cover;
+    display: inline-block;
+}
+.newshoes-section{
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.footwear1{
+    height: 180px;
+    width: 250px;
+    background-image: url("footwear1.webp");
+    background-size: cover;
+    display: inline-block;
+    
+
+}
+.footwear2{
+    height: 180px;
+    width: 250px;
+    background-image: url("footwear2.webp");
+    background-size: cover;
+    display: inline-block;
+
+
+}
+.footwear3{
+    height: 180px;
+    width: 250px;
+    background-image: url("footwear3.webp");
+    background-size: cover;
+    display: inline-block;
+
+
+}
+.footwear4{
+    height: 180px;
+    width: 250px;
+    background-image: url("footwear4.webp");
+    background-size: cover;
+    display: inline-block;
+
+
+}
+.footwear-names{
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.footwear-name1{
+    display: inline-block;
+    margin-right: 40px;
+    cursor: pointer;
+    background-color: pink;
+    border-radius: 8px;
+
+}
+.footwear-name2{
+    display: inline-block;
+    margin-right: 60px;
+    cursor: pointer;
+    background-color: pink;
+    border-radius: 8px;
+    
+}
+.footwear-name3{
+    display: inline-block;
+    margin-right: 40px;
+    cursor: pointer;
+    background-color: pink;
+    border-radius: 8px;
+
+}
+.footwear-name4{
+    display: inline-block;
+    cursor: pointer;
+    background-color: pink;
+    border-radius: 8px;
+
+}
+.simple-text1{
+    color: #551a8b;
+    align-items: center;
+    margin-left: 40px;
+}
+.footer{
+    height: 320px;
+    width: 1550px;
+    background-color: #551a8b;
+    display: inline-block;
+    justify-content: space-evenly;
+    display: flex;
+    margin-bottom: 10px;
+
+}
+pre{
+    color: white;
+}
+.get-text{
+    margin-left: 40px;
+}
+.Email{
+    height: 40px;
+    width: 260px;
+}
+.Sub{
+    height: 40px;
+    width: 130px;
+}
+.line{
+    width: 420px;
+    margin-left: 40px;
+    margin-top: 10px;
+}.connect{
+    color: white;
+    margin-top: 10px;
+}
+.icons{
+    height: 80px;
+    margin-left: 40px;
+}
+.fb{
+    display: inline-block;
+    height: 30px;
+
+}
+.twit{
+    display: inline-block;
+    height: 30px;
+   
+}
+.insta{
+    display: inline-block;
+    height: 30px;
+    
+}
+.cont1{
+    width: 220px;
+    height: 200px;
+    display: inline-block;
+    margin-top: 20px;
+
+}
+.first-div{
+    height: 16px;
+    width: 200px;
+    font-weight: bolder;
+    font-size: 10px;
+    padding-left: 10px;
+    display: inline-block;
+
+}
+.list{
+    width: 140px;
+    height: 15px;
+    color: white;
+    padding: 10px 0px 0px;
+    list-style: none;
+    font-size: 14.5px;
+
+}
+.end-text{
+    display: inline-block;
+}
+.end{
+    display: inline-block;
+   
+}
+.ABOUT{
+    margin-top: 10px;
+    color: white;
+    margin-left: 10px;
+}
+.second-div{
+    height: 16px;
+    width: 200px;
+    font-weight: bolder;
+    font-size: 10px;
+    padding-left: 10px;
+    display: inline-block;
+
+}
+.list1{
+    width: 180px;
+    height: 12px;
+    color: white;
+    font-size: 14.5px;
+    padding: 10px 0px 0px;
+    list-style: none;
+}
+.customer{
+    color: white;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.cont2{
+    margin-right: 40px;
+    margin-top: 20px;
+}
+.sizing{
+    color: white;
+    margin-top: 10px;
+
+}
+.cont3{
+    margin-top: 20px;
+}
+.third-div{
+    height: 16px;
+    width: 200px;
+    font-weight: bolder;
+    font-size: 10px;
+    padding-left: 10px;
+    display: inline-block;
+}
+.list2{
+    width: 180px;
+    height: 12px;
+    color: white;
+    font-size: 14.5px;
+    padding: 10px 0px 0px;
+    list-style: none;
+
+}
+.cont4{
+
+}
+.dukan{
+    color: white;
+    margin-top: 30px;
+
+}
+.conttt3{
+
+}
+.fourth-div{
+    height: 16px;
+    width: 120px;
+    font-weight: bolder;
+    font-size: 10px;
+    display: inline-block;
+
+}
+.list3{
+    width: 120px;
+    height: 16px;
+    color: white;
+    font-size: 14.5px;
+    list-style: none;
+    margin-top: 5px;
+}
+.last-line{
+    font-weight: bolder;
+    font-size: 20px;
+    margin-left: 20px;
+}
+.side-text{
+    margin-left: 1000px;
+    display: inline-block;
+    margin-bottom: 20px;
+    display: flex;
+}
+.link{
+    margin-left: 20px;
+    display: inline-block;
+}
